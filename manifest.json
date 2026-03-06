@@ -1,0 +1,27 @@
+{
+  "name": "BODYLOG — 자기관리 루틴",
+  "short_name": "BODYLOG",
+  "description": "운동, 식사, 수면, 수분을 한 곳에서 관리하는 자기관리 앱",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a0f0e",
+  "theme_color": "#4ade80",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle", "fitness"],
+  "lang": "ko",
+  "dir": "ltr"
+}
